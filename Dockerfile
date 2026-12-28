@@ -17,7 +17,7 @@
 # Stages von 129 auf 32 und beseitigt die einzige CRITICAL (CVE-2026-56367,
 # imagemagick). Betrifft nur base/dev/frontend-build/backend-build — die
 # Prod-Stage erbt von python:3.14-slim und übernimmt per COPY nur .venv+dist.
-FROM python:3.14@sha256:5f1cdbcab9a50594a79502dd73e885456d2a2fc31f1a1fa18484815b37ee9152 AS base
+FROM python:3.15@sha256:df4a11766eb1fc814c2c6ee97f40f2b1344721187b8ba625cd4339577823c1c3 AS base
 
 RUN apt-get update \
   && apt-get install -y --no-install-recommends curl unzip \
